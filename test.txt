@@ -1,0 +1,31 @@
+/* Naruto Theme Mini C++ Test Program */
+/* Author: M-ALi irtza */
+
+mission hokage() {
+    chakra naruto_power -> 100~  //int(chakra) ->(=) ~(;)
+    chakra sasuke_power -> 95~
+    precise chakra_control -> 99.5~ // float(precise)
+    
+    scroll ninja_way -> "Believe It"~ // string(scroll)
+
+    rasengan << "Battle Start"~ //cout(rasengan)
+
+    path (naruto_power >< sasuke_power) { //if(path) >< (==)
+        rasengan << "They are equal"~
+    }
+    diverge { //else(diverge)
+        rasengan << "Power levels differ"~
+    }
+
+    training (naruto_power -> 100) { // while(training)
+        naruto_power -> naruto_power - 10~ //Performing Operation
+        
+        path (naruto_power >< 50) {
+            retreat~  //retreat(break)
+        }
+    }
+
+    @invalid_token_test  //putting invalid tokens intentionally
+    
+    report 0~ //return(report)
+}
